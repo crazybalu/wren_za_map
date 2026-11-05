@@ -1,0 +1,101 @@
+name: v_zy_qzyx_yjry
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_yjry
+primary_key: id
+properties:
+  description: 预警信息（预警分类）。地图上图资源，记录布控预警触警信息（嫌疑人、触警时间地点、指令来源）。
+columns:
+  - name: id
+    type: VARCHAR(50)
+    properties:
+      description: 主键
+  - name: xyrxm
+    type: VARCHAR(100)
+    properties:
+      description: 嫌疑人姓名
+  - name: xyrsfzh
+    type: VARCHAR(50)
+    properties:
+      description: 嫌疑人身份证号
+  - name: xyrrylb_dl
+    type: VARCHAR(50)
+    properties:
+      description: 嫌疑人员类别代码
+  - name: xyrrylbmc
+    type: VARCHAR(100)
+    properties:
+      description: 嫌疑人类别名称
+  - name: yjdz
+    type: VARCHAR(1000)
+    properties:
+      description: 预警地址（撒点卡片标题字段）
+  - name: cjsj_time
+    type: DATE
+    properties:
+      description: 触警日期
+  - name: cjsj
+    type: VARCHAR(19)
+    properties:
+      description: 触警时间
+  - name: zllyzj
+    type: VARCHAR(255)
+    properties:
+      description: 指令来源主键
+  - name: zlly
+    type: VARCHAR(50)
+    properties:
+      description: 指令来源
+  - name: zllymc
+    type: VARCHAR(4000)
+    properties:
+      description: 指令来源名称
+  - name: zllyxlmc
+    type: VARCHAR(4000)
+    properties:
+      description: 指令来源细类名称
+  - name: lon
+    type: VARCHAR(100)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(100)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: pcsdm
+    type: VARCHAR(100)
+    properties:
+      description: 所属派出所代码
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: xzjddm
+    type: TEXT
+    properties:
+      description: 乡镇街道代码
+  - name: sqdm
+    type: TEXT
+    properties:
+      description: 社区代码
+  - name: wgdm
+    type: TEXT
+    properties:
+      description: 网格代码
+  - name: sjgsdwdm
+    type: TEXT
+    properties:
+      description: 数据归属单位代码
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 模糊搜索拼接串
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）

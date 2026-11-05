@@ -1,0 +1,109 @@
+name: v_py_car_tcccrkxx
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_py_car_tcccrkxx
+primary_key: id
+properties:
+  description: 5G停车场信息（场所分类）。地图上图资源，记录停车场位置、车位规模与联系方式。
+columns:
+  - name: id
+    type: VARCHAR(50)
+    properties:
+      description: 主键
+  - name: tccid
+    type: VARCHAR(50)
+    properties:
+      description: 停车场ID
+  - name: tccmc
+    type: VARCHAR(100)
+    properties:
+      description: 停车场名称（撒点卡片标题字段）
+  - name: gtmc
+    type: VARCHAR(100)
+    properties:
+      description: 岗亭名称
+  - name: cksl
+    type: VARCHAR(20)
+    properties:
+      description: 出口数量
+  - name: rksl
+    type: VARCHAR(20)
+    properties:
+      description: 入口数量
+  - name: sszj
+    type: VARCHAR(50)
+    properties:
+      description: 所属镇街
+  - name: ssxzc
+    type: VARCHAR(50)
+    properties:
+      description: 所属行政村
+  - name: s_last_updated
+    type: DATE
+    properties:
+      description: 最后更新时间
+  - name: lon
+    type: DECIMAL
+    properties:
+      description: 经度
+  - name: lat
+    type: DECIMAL
+    properties:
+      description: 纬度
+  - name: sid
+    type: DECIMAL
+    properties:
+      description: 来源系统ID
+  - name: gawrksj
+    type: DATE
+    properties:
+      description: 公安网入库时间
+  - name: pcsdm
+    type: VARCHAR(20)
+    properties:
+      description: 派出所代码
+  - name: sqdm
+    type: VARCHAR(20)
+    properties:
+      description: 社区代码
+  - name: status
+    type: VARCHAR(1)
+    properties:
+      description: 状态
+  - name: tccxxdz
+    type: VARCHAR(200)
+    properties:
+      description: 详细地址
+  - name: ztcw
+    type: DECIMAL
+    properties:
+      description: 总停车位
+  - name: yzycw
+    type: DECIMAL
+    properties:
+      description: 已占用车位
+  - name: sytcw
+    type: DECIMAL
+    properties:
+      description: 剩余停车位
+  - name: lxr
+    type: VARCHAR(100)
+    properties:
+      description: 联系人
+  - name: lxdh
+    type: VARCHAR(20)
+    properties:
+      description: 联系电话
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 模糊搜索拼接串

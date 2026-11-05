@@ -1,0 +1,101 @@
+name: v_zy_qzyx_spdw
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_spdw
+primary_key: id
+properties:
+  description: 视频点位（智感设备分类）。地图上图资源，记录视频监控设备的安装位置与状态。
+columns:
+  - name: id
+    type: VARCHAR(32)
+    properties:
+      description: 主键
+  - name: sbbh
+    type: VARCHAR(255)
+    properties:
+      description: 设备编码
+  - name: sbmc
+    type: VARCHAR(255)
+    properties:
+      description: 设备名称（撒点卡片标题字段）
+  - name: xzqh
+    type: VARCHAR(255)
+    properties:
+      description: 行政区域（静态字典 test_xzqh）
+  - name: pcsdm
+    type: VARCHAR(255)
+    properties:
+      description: 所属派出所代码（动态字典 PCS_DICT）
+  - name: azdz
+    type: VARCHAR(255)
+    properties:
+      description: 安装地址（撒点卡片描述字段）
+  - name: zbbz
+    type: VARCHAR(255)
+    properties:
+      description: 周边标志
+  - name: mpdz
+    type: VARCHAR(255)
+    properties:
+      description: 门牌地址
+  - name: gldw
+    type: VARCHAR(255)
+    properties:
+      description: 管理单位
+  - name: azsj
+    type: TIMESTAMP
+    properties:
+      description: 安装时间（前端按时间段查询）
+  - name: qysj
+    type: TIMESTAMP
+    properties:
+      description: 启用时间
+  - name: bfsj
+    type: TIMESTAMP
+    properties:
+      description: 报废时间
+  - name: sbzt
+    type: VARCHAR(255)
+    properties:
+      description: 设备状态
+  - name: lon
+    type: VARCHAR(255)
+    properties:
+      description: 中心经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(255)
+    properties:
+      description: 中心纬度（字符串存储，数值计算需CAST）
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: searchtext
+    type: VARCHAR(255)
+    properties:
+      description: 模糊搜索拼接串
+  - name: sjgsdwdm
+    type: VARCHAR(255)
+    properties:
+      description: 数据归属单位代码
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: ip
+    type: VARCHAR(255)
+    properties:
+      description: 设备IP地址
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）
+  - name: sqdm
+    type: TEXT
+    properties:
+      description: 社区代码
+  - name: height
+    type: VARCHAR(5)
+    properties:
+      description: 海拔高度

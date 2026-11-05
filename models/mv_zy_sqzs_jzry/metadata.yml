@@ -1,0 +1,181 @@
+name: mv_zy_sqzs_jzry
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: mv_zy_sqzs_jzry
+primary_key: id
+properties:
+  description: 居住人员（人员分类，物化视图）。地图上图资源，记录社区实有人口中的居住人员及其房屋、辖区归属信息。
+columns:
+  - name: id
+    type: VARCHAR
+    properties:
+      description: 主键
+  - name: personid
+    type: VARCHAR
+    properties:
+      description: 人员ID
+  - name: personname
+    type: VARCHAR
+    properties:
+      description: 姓名（撒点卡片标题字段）
+  - name: mob
+    type: VARCHAR
+    properties:
+      description: 手机
+  - name: papernum
+    type: VARCHAR
+    properties:
+      description: 证件号码
+  - name: sex
+    type: VARCHAR
+    properties:
+      description: 性别
+  - name: nation
+    type: VARCHAR
+    properties:
+      description: 民族
+  - name: residetype
+    type: VARCHAR
+    properties:
+      description: 居住类别
+  - name: zdrybs
+    type: VARCHAR
+    properties:
+      description: 重点人员标识/类型
+  - name: caddr
+    type: VARCHAR
+    properties:
+      description: 户籍地址
+  - name: zt
+    type: VARCHAR
+    properties:
+      description: 状态（如：现住）
+  - name: rkbm
+    type: VARCHAR
+    properties:
+      description: 人口编码
+  - name: pcsdm
+    type: VARCHAR
+    properties:
+      description: 所属派出所代码
+  - name: policeid
+    type: VARCHAR
+    properties:
+      description: 民警ID
+  - name: sqdm
+    type: VARCHAR
+    properties:
+      description: 所属社区代码
+  - name: sqmc
+    type: VARCHAR
+    properties:
+      description: 所属社区
+  - name: wgdm
+    type: VARCHAR
+    properties:
+      description: 所属网格代码
+  - name: wgmc
+    type: VARCHAR
+    properties:
+      description: 所属网格
+  - name: xzjddm
+    type: VARCHAR
+    properties:
+      description: 乡镇街道代码
+  - name: sjgsdwdm
+    type: VARCHAR
+    properties:
+      description: 数据归属单位代码
+  - name: pcsmc
+    type: VARCHAR
+    properties:
+      description: 所属派出所
+  - name: xzjdmc
+    type: VARCHAR
+    properties:
+      description: 乡镇街道名称
+  - name: wgid
+    type: VARCHAR
+    properties:
+      description: 网格ID
+  - name: belongtoflood
+    type: VARCHAR
+    properties:
+      description: 居住地址（撒点卡片描述字段）
+  - name: ldid
+    type: VARCHAR
+    properties:
+      description: 楼栋ID（关联 v_zy_qzyx_ldxx.id）
+  - name: jzdz
+    type: VARCHAR
+    properties:
+      description: 居住地址
+  - name: lon
+    type: VARCHAR
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: searchtext
+    type: VARCHAR
+    properties:
+      description: 模糊搜索拼接串
+  - name: suiteid
+    type: VARCHAR
+    properties:
+      description: 套间ID（关联 v_zy_qzyx_tjxx.tjid）
+  - name: rkbq
+    type: VARCHAR
+    properties:
+      description: 人员标签
+  - name: yclx
+    type: VARCHAR(20)
+    properties:
+      description: 异常类型代码
+  - name: ycmc
+    type: VARCHAR(200)
+    properties:
+      description: 异常类型名称
+  - name: yczt
+    type: VARCHAR(1)
+    properties:
+      description: 异常状态
+  - name: zxsj
+    type: TIMESTAMP
+    properties:
+      description: 注销时间
+  - name: tjmc
+    type: VARCHAR(50)
+    properties:
+      description: 套间名称
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: tjid
+    type: VARCHAR
+    properties:
+      description: 套间ID
+  - name: djsj
+    type: TIMESTAMP
+    properties:
+      description: 登记时间
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）
+  - name: rn
+    type: BIGINT
+    properties:
+      description: 行号
+  - name: bs
+    type: INT
+    properties:
+      description: 数据批次标识

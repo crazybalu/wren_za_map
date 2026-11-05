@@ -1,0 +1,113 @@
+name: v_zy_qzyx_mjsb
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_mjsb
+primary_key: id
+properties:
+  description: 门禁设备（智感设备分类）。地图上图资源，记录门禁设备安装位置与异常状态。
+columns:
+  - name: id
+    type: VARCHAR(50)
+    properties:
+      description: 主键
+  - name: lx
+    type: VARCHAR(20)
+    properties:
+      description: 设备类型
+  - name: sn
+    type: VARCHAR(36)
+    properties:
+      description: 设备编号
+  - name: jz
+    type: VARCHAR(20)
+    properties:
+      description: 乡镇/街道名称
+  - name: jzdm
+    type: VARCHAR(20)
+    properties:
+      description: 乡镇/街道代码
+  - name: pcs
+    type: VARCHAR(20)
+    properties:
+      description: 派出所名称
+  - name: pcsdm
+    type: VARCHAR(20)
+    properties:
+      description: 派出所代码（动态字典 PCS_DICT）
+  - name: sq
+    type: VARCHAR(20)
+    properties:
+      description: 社区名称
+  - name: sqdm
+    type: VARCHAR(20)
+    properties:
+      description: 社区代码
+  - name: mpbm
+    type: VARCHAR(50)
+    properties:
+      description: 门牌编码
+  - name: jzwbm
+    type: VARCHAR(50)
+    properties:
+      description: 建筑物编码
+  - name: lon
+    type: VARCHAR(20)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(20)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: dz
+    type: VARCHAR(100)
+    properties:
+      description: 设备地址（撒点卡片标题/描述字段）
+  - name: position1
+    type: VARCHAR(100)
+    properties:
+      description: 设备名称
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: searchtext
+    type: VARCHAR(200)
+    properties:
+      description: 模糊搜索拼接串
+  - name: sjgsdwdm
+    type: VARCHAR
+    properties:
+      description: 数据归属单位代码
+  - name: yclx
+    type: VARCHAR(100)
+    properties:
+      description: 门禁异常类型代码
+  - name: ycmc
+    type: VARCHAR(500)
+    properties:
+      description: 门禁异常名称
+  - name: fxdj
+    type: VARCHAR(5)
+    properties:
+      description: 风险等级
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）
+  - name: wgmc
+    type: VARCHAR(100)
+    properties:
+      description: 网格名称
+  - name: jzwmc
+    type: VARCHAR(200)
+    properties:
+      description: 建筑物名称
+  - name: mpdzmc
+    type: VARCHAR(255)
+    properties:
+      description: 门牌名称

@@ -1,0 +1,29 @@
+relationships:
+  # 已通过数据验证：jzry.ldid 匹配 ldxx.id 约 154 万条；jzry.ldid=ldxx.ldid 为 0
+  - name: jzry_belongs_to_ldxx
+    models:
+      - mv_zy_sqzs_jzry
+      - v_zy_qzyx_ldxx
+    join_type: many_to_one
+    condition: "mv_zy_sqzs_jzry.ldid = v_zy_qzyx_ldxx.id"
+  # 已通过数据验证：jzry.suiteid = tjxx.tjid 匹配约 154 万条
+  - name: jzry_belongs_to_tjxx
+    models:
+      - mv_zy_sqzs_jzry
+      - v_zy_qzyx_tjxx
+    join_type: many_to_one
+    condition: "mv_zy_sqzs_jzry.suiteid = v_zy_qzyx_tjxx.tjid"
+  # 已通过数据验证：zdry.ldid = ldxx.id 全量匹配（35242/35242）
+  - name: zdry_belongs_to_ldxx
+    models:
+      - mv_zy_sqzs_zdry
+      - v_zy_qzyx_ldxx
+    join_type: many_to_one
+    condition: "mv_zy_sqzs_zdry.ldid = v_zy_qzyx_ldxx.id"
+  # 已通过数据验证：zdry.suiteid = tjxx.tjid 匹配 35075/35242
+  - name: zdry_belongs_to_tjxx
+    models:
+      - mv_zy_sqzs_zdry
+      - v_zy_qzyx_tjxx
+    join_type: many_to_one
+    condition: "mv_zy_sqzs_zdry.suiteid = v_zy_qzyx_tjxx.tjid"

@@ -1,0 +1,173 @@
+name: v_zy_qzyx_ldxx
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_ldxx
+primary_key: id
+properties:
+  description: 楼栋信息（场所分类）。地图上图资源，记录标准地址库中楼栋的门牌地址、房屋属性与辖区归属信息。
+columns:
+  - name: id
+    type: VARCHAR(64)
+    properties:
+      description: 主键（楼栋记录ID）
+  - name: mpdzqc
+    type: TEXT
+    properties:
+      description: 门牌地址全称（撒点卡片标题字段）
+  - name: pcsdm
+    type: VARCHAR(255)
+    properties:
+      description: 派出所代码（动态字典 PCS_DICT）
+  - name: pcsmc
+    type: VARCHAR(255)
+    properties:
+      description: 派出所名称
+  - name: pcsid
+    type: VARCHAR(255)
+    properties:
+      description: 派出所ID
+  - name: xzjddm
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道代码
+  - name: xzjdmc
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道名称
+  - name: xzjdid
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道ID
+  - name: sqdm
+    type: VARCHAR(255)
+    properties:
+      description: 社区代码
+  - name: sqmc
+    type: VARCHAR(255)
+    properties:
+      description: 社区名称
+  - name: sqid
+    type: VARCHAR(255)
+    properties:
+      description: 社区ID
+  - name: wgid
+    type: VARCHAR(255)
+    properties:
+      description: 网格ID
+  - name: wgmc
+    type: VARCHAR(255)
+    properties:
+      description: 网格名称
+  - name: wgy
+    type: VARCHAR(255)
+    properties:
+      description: 网格员
+  - name: wgysjh
+    type: VARCHAR(255)
+    properties:
+      description: 网格员手机号码
+  - name: sqmj
+    type: VARCHAR(255)
+    properties:
+      description: 社区民警
+  - name: sqmjsjh
+    type: VARCHAR(255)
+    properties:
+      description: 社区民警手机号
+  - name: ldid
+    type: VARCHAR(255)
+    properties:
+      description: 楼栋ID
+  - name: mpdzbm
+    type: VARCHAR(255)
+    properties:
+      description: 门牌地址编码
+  - name: mpdzmc
+    type: VARCHAR(255)
+    properties:
+      description: 门牌地址名称
+  - name: jzwbm
+    type: VARCHAR(255)
+    properties:
+      description: 建筑物编码
+  - name: jzwmc
+    type: VARCHAR(255)
+    properties:
+      description: 建筑物名称
+  - name: dzmc
+    type: VARCHAR(255)
+    properties:
+      description: 地址名称
+  - name: yzmc
+    type: VARCHAR(255)
+    properties:
+      description: 业主名称
+  - name: yzsjh
+    type: VARCHAR(255)
+    properties:
+      description: 业主手机号
+  - name: lon
+    type: VARCHAR(255)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(255)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: lcs
+    type: VARCHAR(255)
+    properties:
+      description: 楼层数
+  - name: djsj
+    type: TIMESTAMP
+    properties:
+      description: 登记时间
+  - name: gxsj
+    type: TIMESTAMP
+    properties:
+      description: 更新时间
+  - name: fwsx
+    type: VARCHAR(255)
+    properties:
+      description: 房屋属性
+  - name: cqsx
+    type: VARCHAR(255)
+    properties:
+      description: 产权属性
+  - name: fwyt
+    type: VARCHAR(255)
+    properties:
+      description: 房屋用途
+  - name: jzmj
+    type: VARCHAR(255)
+    properties:
+      description: 建筑面积
+  - name: sfazmj
+    type: VARCHAR(255)
+    properties:
+      description: 是否安装门禁（静态字典 00）
+  - name: fwbq
+    type: VARCHAR(255)
+    properties:
+      description: 房屋标签
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 用于模糊搜索拼接串
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: sjgsdwdm
+    type: VARCHAR(255)
+    properties:
+      description: 数据归属单位代码
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）

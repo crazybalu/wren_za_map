@@ -1,0 +1,137 @@
+name: v_zy_qzyx_mj
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_mj
+primary_key: id
+properties:
+  description: 巡组（智感设备分类）。地图上图资源，记录巡逻民警/巡组的岗位、位置与通讯信息。
+columns:
+  - name: jh
+    type: VARCHAR(255)
+    properties:
+      description: 警号
+  - name: djjmc
+    type: VARCHAR(255)
+    properties:
+      description: 对讲机名称
+  - name: xm
+    type: VARCHAR(255)
+    properties:
+      description: 姓名
+  - name: lat
+    type: VARCHAR(255)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: lon
+    type: VARCHAR(255)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: dwmc
+    type: VARCHAR(255)
+    properties:
+      description: 单位名称
+  - name: pcsdm
+    type: VARCHAR(255)
+    properties:
+      description: 派出所代码
+  - name: staytime
+    type: VARCHAR(255)
+    properties:
+      description: 停留时长
+  - name: savetime
+    type: DATE
+    properties:
+      description: 保存时间
+  - name: kssj
+    type: VARCHAR(255)
+    properties:
+      description: 开始时间
+  - name: jssj
+    type: VARCHAR(255)
+    properties:
+      description: 结束时间
+  - name: hh
+    type: VARCHAR(255)
+    properties:
+      description: 呼号
+  - name: gwlx
+    type: VARCHAR(255)
+    properties:
+      description: 岗位类型
+  - name: zjls
+    type: VARCHAR(255)
+    properties:
+      description: 总警力数
+  - name: bbsj
+    type: VARCHAR(50)
+    properties:
+      description: 报备时间
+  - name: gwmc
+    type: VARCHAR(255)
+    properties:
+      description: 岗位名称
+  - name: xlld
+    type: VARCHAR(255)
+    properties:
+      description: 巡逻路段（撒点卡片标题/描述字段）
+  - name: dtpd
+    type: VARCHAR(32)
+    properties:
+      description: 电台频道
+  - name: lxdh
+    type: VARCHAR(255)
+    properties:
+      description: 联系电话
+  - name: id
+    type: VARCHAR(255)
+    properties:
+      description: 设备ID（主键）
+  - name: wg
+    type: VARCHAR(255)
+    properties:
+      description: 网格
+  - name: sfmj
+    type: VARCHAR(100)
+    properties:
+      description: 是否民警
+  - name: sjly
+    type: CHAR(1)
+    properties:
+      description: 数据来源
+  - name: sfjj
+    type: VARCHAR(100)
+    properties:
+      description: 是否纠察
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: xzjddm
+    type: TEXT
+    properties:
+      description: 乡镇街道代码
+  - name: sqdm
+    type: TEXT
+    properties:
+      description: 社区代码
+  - name: wgdm
+    type: TEXT
+    properties:
+      description: 网格代码
+  - name: sjgsdwdm
+    type: TEXT
+    properties:
+      description: 数据归属单位代码
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 模糊搜索拼接串
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）

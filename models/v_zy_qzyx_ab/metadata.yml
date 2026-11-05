@@ -1,0 +1,85 @@
+name: v_zy_qzyx_ab
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_ab
+primary_key: id
+properties:
+  description: 安保（智感设备分类）。地图上图资源，记录安保终端（巡更/定位设备）的实时位置与所属单元。
+columns:
+  - name: id
+    type: VARCHAR(50)
+    properties:
+      description: 主键ID
+  - name: lon
+    type: VARCHAR(50)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(50)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: zdbh
+    type: VARCHAR(50)
+    properties:
+      description: 终端编号（撒点卡片标题字段）
+  - name: sj
+    type: TIMESTAMP
+    properties:
+      description: 定位时间
+  - name: staytime
+    type: VARCHAR(50)
+    properties:
+      description: 停留时长
+  - name: dymc
+    type: VARCHAR(255)
+    properties:
+      description: 单元名称
+  - name: pcsdm
+    type: VARCHAR(255)
+    properties:
+      description: 所属派出所代码
+  - name: pcsmc
+    type: VARCHAR(160)
+    properties:
+      description: 所属派出所名称
+  - name: stayflag
+    type: VARCHAR(10)
+    properties:
+      description: 停留标志
+  - name: newtime
+    type: INT
+    properties:
+      description: 最新时间标记
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: xzjddm
+    type: TEXT
+    properties:
+      description: 乡镇街道代码
+  - name: sqdm
+    type: TEXT
+    properties:
+      description: 社区代码
+  - name: wgdm
+    type: TEXT
+    properties:
+      description: 网格代码
+  - name: sjgsdwdm
+    type: TEXT
+    properties:
+      description: 数据归属单位代码
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 模糊搜索拼接串
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）

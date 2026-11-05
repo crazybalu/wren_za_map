@@ -1,0 +1,113 @@
+name: v_zy_qzyx_qwbb
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_qwbb
+primary_key: id
+properties:
+  description: 勤务督导（智感设备分类）。地图上图资源，记录勤务岗位报备信息（岗位、警力、预警与轨迹）。
+columns:
+  - name: id
+    type: VARCHAR(36)
+    properties:
+      description: 主键
+  - name: gwlx
+    type: VARCHAR(200)
+    properties:
+      description: 岗位类型
+  - name: xlld
+    type: VARCHAR(500)
+    properties:
+      description: 巡逻路段
+  - name: gwmc
+    type: VARCHAR(200)
+    properties:
+      description: 岗位名称（撒点卡片标题字段）
+  - name: bbsj
+    type: VARCHAR(100)
+    properties:
+      description: 报备日期
+  - name: kssj
+    type: VARCHAR(255)
+    properties:
+      description: 开始时间
+  - name: jssj
+    type: VARCHAR(255)
+    properties:
+      description: 结束时间
+  - name: yjlx
+    type: VARCHAR(10)
+    properties:
+      description: 预警类型
+  - name: yjlx_value
+    type: VARCHAR(4000)
+    properties:
+      description: 预警类型值
+  - name: yjsj
+    type: VARCHAR(50)
+    properties:
+      description: 预警时间
+  - name: gjsj
+    type: VARCHAR(200)
+    properties:
+      description: 轨迹时间
+  - name: pcsdm
+    type: VARCHAR(50)
+    properties:
+      description: 派出所代码
+  - name: dwmc
+    type: VARCHAR(4000)
+    properties:
+      description: 单位名称
+  - name: staytime
+    type: VARCHAR(200)
+    properties:
+      description: 停留时长
+  - name: lon
+    type: VARCHAR(255)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(255)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
+  - name: djjbh
+    type: VARCHAR(255)
+    properties:
+      description: 对讲机编号
+  - name: sfmj
+    type: VARCHAR(100)
+    properties:
+      description: 是否民警
+  - name: geom
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=4326）
+  - name: xzjddm
+    type: TEXT
+    properties:
+      description: 乡镇街道代码
+  - name: sqdm
+    type: TEXT
+    properties:
+      description: 社区代码
+  - name: wgdm
+    type: TEXT
+    properties:
+      description: 网格代码
+  - name: sjgsdwdm
+    type: TEXT
+    properties:
+      description: 数据归属单位代码
+  - name: searchtext
+    type: TEXT
+    properties:
+      description: 模糊搜索拼接串
+  - name: geom_3857
+    type: GEOMETRY
+    properties:
+      description: 空间几何字段（PostGIS geometry，SRID=3857 Web墨卡托）
+  - name: sfjp
+    type: VARCHAR(1)
+    properties:
+      description: 是否纠偏（'1'是/'0'否，坐标火星纠偏标记）

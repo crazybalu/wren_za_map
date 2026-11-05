@@ -1,0 +1,145 @@
+name: v_zy_qzyx_tjxx
+table_reference:
+  catalog: ''
+  schema: mapcode
+  table: v_zy_qzyx_tjxx
+primary_key: id
+properties:
+  description: 套间信息（无分类，不上图，用于详情与关联查询）。记录标准地址库中套间的门牌地址、房屋属性与辖区归属信息。
+columns:
+  - name: id
+    type: VARCHAR(64)
+    properties:
+      description: 主键（套间记录ID）
+  - name: xzjddm
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道代码
+  - name: xzjdmc
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道名称
+  - name: xzjdid
+    type: VARCHAR(255)
+    properties:
+      description: 乡镇街道ID
+  - name: pcsdm
+    type: VARCHAR(255)
+    properties:
+      description: 派出所代码
+  - name: pcsmc
+    type: VARCHAR(255)
+    properties:
+      description: 派出所名称
+  - name: pcsid
+    type: VARCHAR(255)
+    properties:
+      description: 派出所ID
+  - name: sqdm
+    type: VARCHAR(255)
+    properties:
+      description: 社区代码
+  - name: sqmc
+    type: VARCHAR(255)
+    properties:
+      description: 社区名称
+  - name: sqid
+    type: VARCHAR(255)
+    properties:
+      description: 社区ID
+  - name: wgid
+    type: VARCHAR(255)
+    properties:
+      description: 网格ID
+  - name: wgmc
+    type: VARCHAR(255)
+    properties:
+      description: 网格名称
+  - name: wgy
+    type: VARCHAR(255)
+    properties:
+      description: 网格员
+  - name: wgysjhm
+    type: VARCHAR(255)
+    properties:
+      description: 网格员手机号码
+  - name: sqmj
+    type: VARCHAR(255)
+    properties:
+      description: 社区民警
+  - name: sqmjsjh
+    type: VARCHAR(255)
+    properties:
+      description: 社区民警手机号
+  - name: ldid
+    type: VARCHAR(255)
+    properties:
+      description: 楼栋ID
+  - name: mpdzbm
+    type: VARCHAR(255)
+    properties:
+      description: 门牌地址编码
+  - name: mpdzmc
+    type: VARCHAR(255)
+    properties:
+      description: 门牌地址名称
+  - name: jzwbm
+    type: VARCHAR(255)
+    properties:
+      description: 建筑物编码
+  - name: jzwmc
+    type: VARCHAR(255)
+    properties:
+      description: 建筑物名称
+  - name: tjid
+    type: VARCHAR(255)
+    properties:
+      description: 套间ID（人员资源 suiteid 关联此字段）
+  - name: tjbm
+    type: VARCHAR(255)
+    properties:
+      description: 套间编码
+  - name: tjmc
+    type: VARCHAR(255)
+    properties:
+      description: 套间名称
+  - name: djsj
+    type: TIMESTAMP
+    properties:
+      description: 登记时间
+  - name: gxsj
+    type: TIMESTAMP
+    properties:
+      description: 更新时间
+  - name: fwsx
+    type: VARCHAR(255)
+    properties:
+      description: 房屋属性
+  - name: cqsx
+    type: VARCHAR(255)
+    properties:
+      description: 产权属性
+  - name: fwyt
+    type: VARCHAR(255)
+    properties:
+      description: 房屋用途
+  - name: tjmj
+    type: VARCHAR(255)
+    properties:
+      description: 套间面积
+  - name: fx
+    type: VARCHAR(255)
+    properties:
+      description: 朝向
+  - name: lc
+    type: VARCHAR(255)
+    properties:
+      description: 楼层
+  - name: lon
+    type: VARCHAR(255)
+    properties:
+      description: 经度（字符串存储，数值计算需CAST）
+  - name: lat
+    type: VARCHAR(255)
+    properties:
+      description: 纬度（字符串存储，数值计算需CAST）
