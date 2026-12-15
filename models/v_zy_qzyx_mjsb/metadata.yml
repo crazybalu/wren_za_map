@@ -78,7 +78,7 @@ columns:
   - name: sjgsdwdm
     type: VARCHAR
     properties:
-      description: 数据归属单位代码
+      description: 数据归属单位代码（强制过滤字段：查询本模型时必须附加 sjgsdwdm LIKE '<前缀>%' 模糊匹配条件，前缀由用户指定，如 sjgsdwdm LIKE '4401%'）
   - name: yclx
     type: VARCHAR(100)
     properties:

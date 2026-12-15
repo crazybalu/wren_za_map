@@ -1,0 +1,95 @@
+# Wren 语义层 MCP 服务（HTTP 传输，容器内监听 0.0.0.0:8083）
+# 部署前请把 image 换成实际的镜像仓库地址，例如 registry.example.com/ai/wren-za-map:0.1.0
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: wren-mcp
+  labels:
+    app: wren-mcp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: wren-mcp
+  template:
+    metadata:
+      labels:
+        app: wren-mcp
+    spec:
+      containers:
+        - name: wren-mcp
+          image: registry.zf.sinobest.cn:5000/zf-gc-03/wren-za-map:0.1.4
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8082
+          env:
+            - name: WREN_MCP_HOST
+              value: "0.0.0.0"
+            - name: WREN_MCP_PORT
+              value: "8083"
+            - name: PGHOST
+              valueFrom:
+                secretKeyRef:
+                  name: wren-pg
+                  key: PGHOST
+            - name: PGPORT
+              valueFrom:
+                secretKeyRef:
+                  name: wren-pg
+                  key: PGPORT
+            - name: PGDATABASE
+              valueFrom:
+                secretKeyRef:
+                  name: wren-pg
+                  key: PGDATABASE
+            - name: PGUSER
+              valueFrom:
+                secretKeyRef:
+                  name: wren-pg
+                  key: PGUSER
+            - name: PGPASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: wren-pg
+                  key: PGPASSWORD
+          volumeMounts:
+            # 运行时生成 profiles.yml、记忆索引的目录
+            - name: wren-home
+              mountPath: /data/wren
+          readinessProbe:
+            tcpSocket:
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            tcpSocket:
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+      volumes:
+        - name: wren-home
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: wren-mcp
+  labels:
+    app: wren-mcp
+spec:
+  type: NodePort
+  selector:
+    app: wren-mcp
+  ports:
+    - name: http
+      port: 8082
+      targetPort: 8082
+      nodePort: 33998

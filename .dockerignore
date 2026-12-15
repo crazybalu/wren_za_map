@@ -1,0 +1,8 @@
+.git
+.gitignore
+.wren
+target
+**/__pycache__
+**/*.pyc
+Dockerfile
+.dockerignore
